@@ -88,7 +88,7 @@ jobs:
             --repo tlsgusdlf33/G19 \
             --target "$SRC_SHA" \
             --title "G19 초성 시장 단어 퍼즐 v${VERSION}" \
-            --notes "G19 초성 시장 단어 퍼즐 v${VERSION} (소스 커밋 ${SRC_SHA}). 임시 패키지명 com.hulkmacaron.g19temp, AdMob 테스트 ID 사용 중이라 실제 광고 수익은 발생하지 않습니다. 서명은 Play 콘솔 관리 예정, 업로드 키 서명본입니다."
+            --notes "G19 초성 시장 단어 퍼즐 v${VERSION} (소스 커밋 ${SRC_SHA}). 패키지명 com.hulkmacaron.chosungmarket, AdMob 테스트 ID 사용 중이라 실제 광고 수익은 발생하지 않습니다. 서명은 Play 콘솔 관리 예정, 업로드 키 서명본입니다."
 
       - name: Delete previous workflow runs
         if: always()
